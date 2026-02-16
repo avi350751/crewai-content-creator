@@ -1,0 +1,17 @@
+creator_task:
+  description: >
+    Conduct a thorough research about {topic}.
+    Make sure you create interesting and read-worthy content about {topic}.
+  expected_output: >
+    A clear and concise content
+  agent: creator
+  output_file: output/content.md
+
+editor_task:
+  description: >
+    Review and rate the content, refine wherever necessary to ensure clarity , accuracy and readability.
+  expected_output: >
+    Ensure the delivery is polished, engaging, and audience-focused content.
+    Create a markdown file with the edited content.
+  agent: editor
+  output_file: output/edited_content.md
